@@ -1,0 +1,16 @@
+{
+  "name": "besinpusulasikanitadayalib",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Besin Pusulası — Kanıta Dayalı B — Kurt27 Studio v0.6 ile üretildi",
+  "scripts": {
+    "build": "echo 'Web assets ready in www/'"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  }
+}

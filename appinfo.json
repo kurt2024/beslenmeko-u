@@ -1,0 +1,10 @@
+{
+  "id": "com.kurt27.besinpusulasikanitadayalib",
+  "version": "1.0.0",
+  "vendor": "Kurt27 Studio",
+  "type": "web",
+  "main": "index.html",
+  "title": "Besin Pusulası — Kanıta Dayalı B",
+  "icon": "icon.png",
+  "resolution": "1920x1080"
+}
